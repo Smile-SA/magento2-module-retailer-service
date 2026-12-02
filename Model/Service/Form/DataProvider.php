@@ -1,5 +1,18 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerService
+ * @author    Fanny DECLERCK <fadec@smile.fr>
+ * @copyright 2019 Smile
+ * @license   Open Software License ("OSL") v. 3.0
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerService\Model\Service\Form;
@@ -11,6 +24,13 @@ use Magento\Ui\DataProvider\AbstractDataProvider;
 use Smile\RetailerService\Api\Data\ServiceInterface;
 use Smile\RetailerService\Model\ResourceModel\Service\CollectionFactory;
 
+/**
+ * DataProvider
+ *
+ * @category Smile
+ * @package  Smile\RetailerService
+ * @author   Fanny DECLERCK <fadec@smile.fr>
+ */
 class DataProvider extends AbstractDataProvider
 {
     // phpcs:disable SlevomatCodingStandard.TypeHints.PropertyTypeHint.MissingAnyTypeHint
